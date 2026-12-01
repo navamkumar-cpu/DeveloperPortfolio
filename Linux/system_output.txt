@@ -1,0 +1,55 @@
+===== Q1 LINUX SYSTEM PROFILE =====
+
+1. CURRENT USER
+kali
+
+2. CURRENT DIRECTORY
+/home/kali/DeveloperPortfolio/Linux
+
+3. KERNEL INFORMATION
+Linux kali 6.19.14+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
+
+4. OPERATING SYSTEM
+PRETTY_NAME="Kali GNU/Linux Rolling"
+NAME="Kali GNU/Linux"
+VERSION_ID="2026.2"
+VERSION="2026.2"
+VERSION_CODENAME=kali-rolling
+ID=kali
+ID_LIKE=debian
+HOME_URL="https://www.kali.org/"
+SUPPORT_URL="https://forums.kali.org/"
+BUG_REPORT_URL="https://bugs.kali.org/"
+ANSI_COLOR="1;31"
+
+5. HOSTNAME
+kali
+
+6. DATE AND TIME
+Tue Dec  1 12:36:39 AM EST 2026
+
+7. DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+udev            871M     0  871M   0% /dev
+tmpfs           194M  1.2M  193M   1% /run
+/dev/sda1        79G   16G   59G  22% /
+tmpfs           967M  4.0K  967M   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           967M   72K  967M   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           194M  108K  194M   1% /run/user/1000
+
+8. MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       1.0Gi       156Mi        27Mi       970Mi       927Mi
+Swap:          953Mi        16Ki       953Mi
+
+9. DIRECTORY LISTING
+total 16
+drwxrwxr-x 2 kali kali 4096 Dec  1 00:36 .
+drwxrwxr-x 7 kali kali 4096 Dec  1 00:31 ..
+-rw-rw-r-- 1 kali kali 1344 Dec  1 00:36 system_output.txt
+-rw-rw-r-- 1 kali kali  526 Dec  1 00:36 system_profile.txt
+
+10. SYSTEM UPTIME
+ 00:36:39 up 8 min,  1 user,  load average: 0.08, 0.18, 0.10

@@ -1,0 +1,8 @@
+======================================
+ K.R. Mangalam University - Lab Record
+======================================
+Student Name: Your Name
+Course: CSE103
+Semester: 2
+Welcome to my Developer Portfolio!
+Script executed successfully.

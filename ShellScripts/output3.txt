@@ -1,0 +1,17 @@
+===== SYSTEM INFORMATION =====
+Current User:
+kali
+Hostname:
+kali
+Current Date:
+Tue Dec  1 12:44:01 AM EST 2026
+Operating System:
+PRETTY_NAME="Kali GNU/Linux Rolling"
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        79G   16G   59G  22% /
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       1.1Gi       159Mi        30Mi       877Mi       834Mi
+Swap:          953Mi        16Ki       953Mi
+===== END OF REPORT =====

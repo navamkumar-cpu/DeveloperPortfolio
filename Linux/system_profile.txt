@@ -1,0 +1,35 @@
+BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO
+Q1 - LINUX SYSTEM PROFILE
+CO1 - System Profile and Linux Command Outputs
+
+1. Current User
+Command: whoami
+
+2. Current Working Directory
+Command: pwd
+
+3. Linux Kernel Information
+Command: uname -a
+
+4. Operating System Information
+Command: cat /etc/os-release
+
+5. Hostname
+Command: hostname
+
+6. Date and Time
+Command: date
+
+7. Disk Usage
+Command: df -h
+
+8. Memory Usage
+Command: free -h
+
+9. Directory Listing
+Command: ls -la
+
+10. System Uptime
+Command: uptime
+
+END OF LINUX SYSTEM PROFILE
